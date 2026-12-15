@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes (100% offline)
+        run: |
+          chmod +x bin/ara626
+          python -m unittest discover -s tests -v
+      - name: Demo determinística e gráfico byte a byte
+        run: |
+          ./bin/ara626 demo
+          ./bin/ara626 plano --de google --para proton exemplo/contatos.vcf exemplo/agenda.ics
+          ./bin/ara626 grafico /tmp/grafico-626.svg
+          diff assets/grafico.svg /tmp/grafico-626.svg
