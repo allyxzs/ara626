@@ -1,0 +1,28 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Maria Silva
+EMAIL:maria@exemplo.org
+TEL:+55 11 90000-0001
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:João Pereira
+EMAIL:joao@exemplo.org
+TEL:+55 21 90000-0002
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Maria Silva
+EMAIL:maria@exemplo.org
+TEL:+55 11 90000-0001
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Ana Costa
+EMAIL:ana@exemplo.org
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:João Pereira
+EMAIL:joao.trabalho@exemplo.org
+END:VCARD
