@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f4ecd9"/>
+<text x="410" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#3a2c1c">ARA 626 · Migração de Contas</text>
+<text x="410" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#6b543a">malas da demo Google → Proton · 16 itens únicos</text>
+<text x="190" y="132" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#3a2c1c">agenda</text>
+<rect x="205" y="110" width="322" height="32" rx="6" fill="#2e7d4f"/>
+<text x="537" y="132" font-family="Georgia,serif" font-size="15" fill="#3a2c1c">3 · direto</text>
+<text x="190" y="194" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#3a2c1c">contatos</text>
+<rect x="205" y="172" width="430" height="32" rx="6" fill="#2e7d4f"/>
+<text x="645" y="194" font-family="Georgia,serif" font-size="15" fill="#3a2c1c">4 · direto</text>
+<text x="190" y="256" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#3a2c1c">favoritos</text>
+<rect x="205" y="234" width="430" height="32" rx="6" fill="#b03a3a"/>
+<text x="645" y="256" font-family="Georgia,serif" font-size="15" fill="#3a2c1c">4 · sem-suporte</text>
+<text x="190" y="318" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#3a2c1c">notas</text>
+<rect x="205" y="296" width="322" height="32" rx="6" fill="#b03a3a"/>
+<text x="537" y="318" font-family="Georgia,serif" font-size="15" fill="#3a2c1c">3 · sem-suporte</text>
+<text x="190" y="380" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#3a2c1c">senhas</text>
+<rect x="205" y="358" width="215" height="32" rx="6" fill="#8a4b9e"/>
+<text x="430" y="380" font-family="Georgia,serif" font-size="15" fill="#3a2c1c">2 · manual</text>
+<text x="410" y="432" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#6b543a">verde direto · âmbar converter · roxo manual · vermelho sem suporte no destino</text>
+</svg>
